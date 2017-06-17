@@ -2,7 +2,7 @@ There are some fairly expensive products for watering plants when you are gone, 
 
 To enable folks to recreate this system I've documented the following:
 
--Bill of Materials
--Wiring Diagrams
--Code
--Instructions
+    -Bill of Materials
+    -Wiring Diagrams
+    -Code
+    -Instructions
