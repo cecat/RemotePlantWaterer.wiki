@@ -1,0 +1,1 @@
+There are some fairly expensive products for watering plants when you are gone, but there are also some pretty low quality systems.  I have not found one that is easily integrated with web services like IFTTT, so I decided to create one.
